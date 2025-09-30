@@ -1,0 +1,13 @@
+.footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0px;
+    background-color: var(--body-font-color);
+    color: var(--main-font-color);
+}
+
+.footer p {
+    text-align: center;
+    line-height: 0px;
+    font-size: var(--font-size-small);
+}

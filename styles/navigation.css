@@ -1,0 +1,29 @@
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    background-color: var(--body-font-color);
+    color: var(--main-font-color);
+}
+
+.header h1 {
+    text-align: center;
+    margin: 5px;
+}
+
+.header nav {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin: 10px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: var(--main-font-color);
+    font-size: var(--font-size-small);
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}

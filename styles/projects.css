@@ -1,0 +1,38 @@
+.projects-header {
+    width: 100%;
+}
+
+.projects-container {
+    display: flex;
+    gap: 20px;
+}
+
+.project-details-btn {
+    font-family: var(--font-family);
+    font-size: 18px;
+    color: var(--body-font-color);
+    border: 1px solid var(--body-font-color);
+    border-radius: 5px;
+}
+
+.project-details-btn:hover {
+    cursor: pointer;
+}
+
+.project {
+    flex: 1 1 30%;
+}
+
+.project h3 {
+    margin: 0px;
+}
+
+.project p,
+.project-description {
+    font-size: var(--font-size-small);
+    margin: 10px 0px;
+}
+
+.project-description {
+    margin-top: 20px;
+}

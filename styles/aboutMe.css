@@ -1,0 +1,17 @@
+.about {
+    color: var(--body-font-color);
+}
+
+.about-header {
+    width: 100%;
+}
+
+.about-container {
+    display: flex;
+    gap: 30px;
+}
+
+.about-right p {
+    margin-top: 0px;
+    font-size: var(--font-size-small);
+}
